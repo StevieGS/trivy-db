@@ -6,7 +6,7 @@ on:
 
 env:
   DB_VERSION: 2
-  GH_OWNER: StevieGS
+  GH_OWNER: steviegs
   IMAGE_NAME: trivy-db-localbuild
   REGISTRY: ghcr.io
 
